@@ -82,16 +82,16 @@ et téléchargeable dans la page **Releases** du dépôt.
 ## Captures d'écran
 
 ## Test
-![Test](screenshots/test.png)
+![Test](screenshots/test.png.png)
 
 ## Validité
-![Validite](screenshots/validité.png)
+![Validite](screenshots/validité.png.png)
 
 ## Suppression et Annulation
-![Suppression et Annulation](screenshots/suppressionetannulation.png)
+![Suppression et Annulation](screenshots/suppression%20et%20annulation.png)
 
 ## Chevauchement
-![chevauchement](screenshots/chevauchement.png)
+![chevauchement](screenshots/chevauchement.png.png)
 
 ## Enregistrer
 ![Enregistrer](screenshots/enregistrer.png)
