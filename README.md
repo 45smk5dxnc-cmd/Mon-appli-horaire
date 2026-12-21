@@ -1,10 +1,8 @@
-# Horaire des cours
-
-Application Flutter (Android et Web) pour noter les cours de chaque jour avec la salle
-et l'heure, et afficher **le prochain cours selon l'heure actuelle**.
-
-Travail pratique de Programmation Mobile, L3 Informatique, Université de
-Kinshasa (2026-2027), prof. Justin Nduhura. **Sujet n° 14.**
+# TP Flutter-Programmation Mobile
+# L3 Informatique-UNIKIN
+# Année Académique 2026-2027
+# Sujet N°14 : HORAIRE DES COURS 
+# Nom de l'application : MON APPLI HORAIRE
 
 ## Groupe
 
@@ -15,6 +13,8 @@ Kinshasa (2026-2027), prof. Justin Nduhura. **Sujet n° 14.**
 | KONGOLO |KONI |membre |
 | SOUMANI | BIBOY|membre |
 
+# Explication du sujet
+ L'application enrégistre les cours de chaque jour avec la salle et l'heure, et affiche le prochain cours selon l'heure actuelle.
 ## Fonctionnalités
 
 - Écran **Horaire** : carte « En cours / Prochain cours », choix du jour
@@ -71,13 +71,8 @@ flutter test
 ```
 
 ## Générer l'APK
-
-```bash
-flutter build apk --release
-```
-
-Le fichier est créé dans `build/app/outputs/flutter-apk/app-release.apk`
-et téléchargeable dans la page **Releases** du dépôt.
+L'APK est téléchargeable dans la page **Releases** du dépôt.
+Release : https://github.com/45smk5dxnc-cmd/Mon-appli-horaire/releases
 
 ## Captures d'écran
 
